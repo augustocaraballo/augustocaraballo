@@ -2,8 +2,8 @@
 
 Product Designer in B2B fintech. I design the tools others build with, and I take them to code.
 
-**portfolio.** My portfolio site, built with Next.js, TypeScript, Tailwind and MDX, working with Claude Code. DECISIONS.md records every decision and why it was made.
+**[portfolio](https://github.com/augustocaraballo/portfolio).** My portfolio site, built with Next.js, TypeScript, Tailwind and MDX, working with Claude Code. DECISIONS.md records every decision and why it was made.
 
-**recreations.** Interface recreations for my case studies, built in React with design tokens. My past work is under NDA, so every bank and every number here is fictional.
+**[recreations](https://github.com/augustocaraballo/recreations).** Interface recreations for my case studies, built in React with design tokens. My past work is under NDA, so every bank and every number here is fictional.
 
 Bogotá, Colombia · [LinkedIn](https://www.linkedin.com/in/augustocaraballo) · augustocaraballo116@gmail.com
