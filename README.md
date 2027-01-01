@@ -8,4 +8,4 @@ Product Designer in B2B fintech. I design the tools others build with, and I tak
 
 **[figma-brand-mode-skill](https://github.com/augustocaraballo/figma-brand-mode-skill).** A Claude skill that reads a bank's website and returns its brand as a Figma variable mode for a multi-brand design system.
 
-Bogotá, Colombia · [LinkedIn](https://www.linkedin.com/in/augustocaraballo) · augustocaraballo116@gmail.com
+Bogotá, Colombia · [augustocaraballo.co](https://augustocaraballo.co/en) · [LinkedIn](https://www.linkedin.com/in/augustocaraballo) · augustocaraballo116@gmail.com
